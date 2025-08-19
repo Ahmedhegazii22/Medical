@@ -1,0 +1,22 @@
+.department {
+  background-color: $light-gray;
+  padding: 40px;
+font-family: $main-font;
+  &__iconRow {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+
+    .card-icon {
+      text-align: left; 
+    }
+  }
+
+  &__btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 5px;
+  }
+}

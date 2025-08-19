@@ -1,0 +1,121 @@
+.insurance {
+  font-family: $main-font;
+  padding: 50px 0;
+  text-align: center;
+
+  h3 {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  p {
+    color: $gray-color;
+    margin-bottom: 20px;
+  }
+
+  &__logos {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0;
+    border: 1px solid $light-gray;
+
+    div {
+      padding: 20px;
+      border-right: 1px solid $light-gray;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      &:last-child {
+        border-right: none;
+      }
+
+      img {
+        max-height: 50px;
+        object-fit: contain;
+      }
+    }
+  }
+}
+
+.testimonial {
+  font-family: $main-font;
+
+  background: #2d529f;
+  color: $light-color;
+  padding: 60px 20px;
+  text-align: center;
+
+  .quote-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+  }
+
+  h4 {
+    font-weight: 700;
+    margin-top: 15px;
+  }
+}
+
+.footer {
+  font-family: $main-font;
+text-align: center;
+  background: $gray-color;
+  color: $light-gray;
+  padding: 50px 20px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+
+  h5 {
+    color: $light-color;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  ul,
+  p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  &__social {
+    display: flex;
+    gap: 10px;
+
+    a {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 30px;
+      height: 30px;
+      background: $gray-color;
+      border-radius: 4px;
+      color: $light-color;
+      font-size: 14px;
+      transition: background 0.3s;
+
+      &:hover {
+        background: $secondary-color;
+      }
+    }
+  }
+
+  &__bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid $gray-color;
+    font-size: 13px;
+  }
+}

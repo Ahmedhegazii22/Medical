@@ -1,0 +1,91 @@
+.home {
+  height: 100vh;
+  background-image: url("../images/medical-slide-1.jpg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: $main-font;
+
+  &__overlay {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: $light-color;
+
+    .specialists-header {
+      h2 {
+        font-size: 4rem;
+        font-weight: 900;
+        margin-bottom: 0.5rem;
+      }
+
+      .subtitle {
+        font-size: 1.3rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+
+      .location {
+        font-size: 1rem;
+        border-top: 1px solid $light-color;
+        padding-top: 0.5rem;
+
+        
+      }
+    }
+  }
+
+  &__boxes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 100%;
+    transform: translateY(50%);
+
+    .box {
+      text-align: center;
+      padding: 1.5rem;
+      color: $light-color;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      font-size: 1rem;
+      font-weight: bold;
+
+      &:nth-child(1) {
+        background: #0077b6;
+      }
+      &:nth-child(2) {
+        background: #0096c7;
+      }
+      &:nth-child(3) {
+        background: #00b4d8;
+      }
+      &:nth-child(4) {
+        background: #023e8a;
+      }
+
+      i {
+        font-size: 1.5rem;
+      }
+
+      h3 {
+        margin: 0;
+        font-size: 1.2rem;
+      }
+
+      p {
+        margin: 0;
+        font-size: 0.9rem;
+        font-weight: normal;
+      }
+    }
+  }
+}
